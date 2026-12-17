@@ -1,6 +1,6 @@
 """Print a three-word production outage alert with a parenthetical reason."""
 
-ALERT = "Production Is Down (something broke again)"
+ALERT = "Backups Were Decorative (restore button lied)"
 
 
 def main() -> None:
